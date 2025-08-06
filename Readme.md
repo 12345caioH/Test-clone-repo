@@ -34,3 +34,8 @@ Acesse a versão publicada em: https://ebac-qe.github.io/aula-html-ebac/
 6. Aguarde alguns minutos e acesse o link gerado
 
 Sua página ficará disponível em: `https://[seu-usuario].github.io/[nome-do-repositorio]/`
+
+
+
+
+teste de clone repo!!
